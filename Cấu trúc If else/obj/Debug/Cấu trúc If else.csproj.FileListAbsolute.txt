@@ -1,0 +1,9 @@
+D:\nhóm 2\tuanpc\Cấu trúc If else\Cấu trúc If else\bin\Debug\Cấu trúc If else.exe.config
+D:\nhóm 2\tuanpc\Cấu trúc If else\Cấu trúc If else\bin\Debug\Cấu trúc If else.exe
+D:\nhóm 2\tuanpc\Cấu trúc If else\Cấu trúc If else\bin\Debug\Cấu trúc If else.pdb
+D:\nhóm 2\tuanpc\Cấu trúc If else\Cấu trúc If else\obj\Debug\Cấu trúc If else.csprojResolveAssemblyReference.cache
+D:\nhóm 2\tuanpc\Cấu trúc If else\Cấu trúc If else\obj\Debug\Cấu_trúc_If_else.Form1.resources
+D:\nhóm 2\tuanpc\Cấu trúc If else\Cấu trúc If else\obj\Debug\Cấu_trúc_If_else.Properties.Resources.resources
+D:\nhóm 2\tuanpc\Cấu trúc If else\Cấu trúc If else\obj\Debug\Cấu trúc If else.csproj.GenerateResource.Cache
+D:\nhóm 2\tuanpc\Cấu trúc If else\Cấu trúc If else\obj\Debug\Cấu trúc If else.exe
+D:\nhóm 2\tuanpc\Cấu trúc If else\Cấu trúc If else\obj\Debug\Cấu trúc If else.pdb
